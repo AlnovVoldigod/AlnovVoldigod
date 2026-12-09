@@ -1,9 +1,116 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="Moch Noval Eka Saputra (@ALNOVVOLDIGOD)">
-  <!-- Canvas & Hairline Border -->
-  <rect x="0.5" y="0.5" width="899" height="179" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="899" height="179" rx="6"/>
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d13"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111926"/>
+    </linearGradient>
+
+    <radialGradient id="glow-cool" cx="84%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#1f6feb" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-crimson" cx="14%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#f85149" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#da3633" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rain-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79c0ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rain-stroke-soft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5d6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a5d6ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a5d6ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#21262d"/>
+      <stop offset="55%" stop-color="#30363d"/>
+      <stop offset="85%" stop-color="#388bfd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#21262d"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#30363d" opacity="0.55"/>
+    </pattern>
+
+    <style>
+      .rain-fast {
+        animation: rainDropA 3.2s linear infinite;
+      }
+      .rain-slow {
+        animation: rainDropB 4.8s linear infinite;
+      }
+      .node-pulse {
+        animation: pulseRing 3.6s ease-in-out infinite;
+        transform-origin: 32px 32px;
+      }
+      @keyframes rainDropA {
+        0% { transform: translate(0px, -60px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translate(-22px, 88px); opacity: 0; }
+      }
+      @keyframes rainDropB {
+        0% { transform: translate(0px, -70px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translate(-28px, 105px); opacity: 0; }
+      }
+      @keyframes pulseRing {
+        0%, 100% { transform: scale(1); opacity: 0.55; }
+        50% { transform: scale(1.45); opacity: 0.12; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rain-fast, .rain-slow, .node-pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Clipped Atmospheric Background -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="180" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="900" height="180" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="900" height="180" fill="url(#glow-cool)"/>
+    <rect x="0" y="0" width="900" height="180" fill="url(#glow-crimson)"/>
+
+    <!-- Subtle Rain Streaks (matching profile avatar mood) -->
+    <g transform="rotate(14 450 90)">
+      <g class="rain-fast" stroke="url(#rain-stroke)" stroke-width="1" stroke-linecap="round">
+        <line x1="95" y1="10" x2="95" y2="54"/>
+        <line x1="185" y1="-20" x2="185" y2="32"/>
+        <line x1="310" y1="25" x2="310" y2="75"/>
+        <line x1="445" y1="-10" x2="445" y2="40"/>
+        <line x1="575" y1="18" x2="575" y2="68"/>
+        <line x1="695" y1="-15" x2="695" y2="38"/>
+        <line x1="815" y1="12" x2="815" y2="62"/>
+      </g>
+      <g class="rain-slow" stroke="url(#rain-stroke-soft)" stroke-width="0.9" stroke-linecap="round">
+        <line x1="50" y1="30" x2="50" y2="82"/>
+        <line x1="140" y1="0" x2="140" y2="48"/>
+        <line x1="250" y1="-25" x2="250" y2="30"/>
+        <line x1="380" y1="15" x2="380" y2="70"/>
+        <line x1="510" y1="-18" x2="510" y2="34"/>
+        <line x1="635" y1="22" x2="635" y2="78"/>
+        <line x1="755" y1="-8" x2="755" y2="45"/>
+        <line x1="860" y1="28" x2="860" y2="80"/>
+      </g>
+    </g>
+  </g>
 
   <!-- Swiss-Grid Structural Rules -->
-  <line x1="48" y1="48" x2="852" y2="48" stroke="#21262d" stroke-width="1"/>
+  <line x1="48" y1="48" x2="852" y2="48" stroke="url(#rule-glow)" stroke-width="1"/>
   <line x1="48" y1="144" x2="852" y2="144" stroke="#21262d" stroke-width="1"/>
   <line x1="684" y1="48" x2="684" y2="144" stroke="#21262d" stroke-width="1"/>
 
@@ -22,7 +129,7 @@
   <!-- Top Bar: Handle & Minimal Crosshair -->
   <text x="48" y="31" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" letter-spacing="2.2">@ALNOVVOLDIGOD</text>
 
-  <g stroke="#30363d" stroke-width="1" fill="none">
+  <g stroke="#388bfd" stroke-opacity="0.55" stroke-width="1" fill="none">
     <circle cx="844" cy="27" r="5"/>
     <line x1="836" y1="27" x2="852" y2="27"/>
     <line x1="844" y1="19" x2="844" y2="35"/>
@@ -33,11 +140,15 @@
 
   <!-- Right Column: Monochrome Geometric Module -->
   <g transform="translate(736, 64)">
-    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#30363d" stroke-width="1"/>
+    <rect x="0" y="0" width="64" height="64" fill="#0d1117" fill-opacity="0.45" stroke="#30363d" stroke-width="1"/>
     <line x1="0" y1="64" x2="64" y2="0" stroke="#30363d" stroke-width="1"/>
     <line x1="32" y1="0" x2="32" y2="64" stroke="#21262d" stroke-width="1"/>
     <line x1="0" y1="32" x2="64" y2="32" stroke="#21262d" stroke-width="1"/>
-    <rect x="0" y="0" width="8" height="8" fill="#8b949e"/>
+    <rect x="0" y="0" width="8" height="8" fill="#58a6ff" fill-opacity="0.85"/>
+    <circle class="node-pulse" cx="32" cy="32" r="9" fill="none" stroke="#58a6ff" stroke-width="1"/>
     <circle cx="32" cy="32" r="2.5" fill="#f0f6fc"/>
   </g>
+
+  <!-- Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="899" height="179" rx="6" fill="none" stroke="#30363d" stroke-width="1"/>
 </svg>
