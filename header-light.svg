@@ -6,71 +6,67 @@
 
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="60%" stop-color="#f6f8fa"/>
-      <stop offset="100%" stop-color="#eef3f9"/>
+      <stop offset="55%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#eaf1fb"/>
     </linearGradient>
 
-    <radialGradient id="glow-cool" cx="84%" cy="54%" r="48%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
-      <stop offset="55%" stop-color="#54aeff" stop-opacity="0.04"/>
+    <radialGradient id="glow-cool" cx="82%" cy="52%" r="52%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#54aeff" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="glow-crimson" cx="14%" cy="82%" r="42%">
-      <stop offset="0%" stop-color="#cf222e" stop-opacity="0.05"/>
-      <stop offset="60%" stop-color="#ff8182" stop-opacity="0.02"/>
+    <radialGradient id="glow-crimson" cx="15%" cy="85%" r="46%">
+      <stop offset="0%" stop-color="#cf222e" stop-opacity="0.07"/>
+      <stop offset="55%" stop-color="#ff8182" stop-opacity="0.02"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="rain-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0969da" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.3"/>
       <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="rain-stroke-soft" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#54aeff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#54aeff" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#54aeff" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#54aeff" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="rule-glow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#eaeef2"/>
-      <stop offset="55%" stop-color="#d0d7de"/>
-      <stop offset="85%" stop-color="#0969da" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#d0d7de"/>
+      <stop offset="82%" stop-color="#0969da" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#eaeef2"/>
     </linearGradient>
 
     <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.85" fill="#afb8c1" opacity="0.45"/>
+      <circle cx="12" cy="12" r="0.95" fill="#afb8c1" opacity="0.55"/>
     </pattern>
 
     <style>
       .rain-fast {
-        animation: rainDropA 3.2s linear infinite;
+        animation: rainDropA 2.4s linear infinite;
       }
       .rain-slow {
-        animation: rainDropB 4.8s linear infinite;
+        animation: rainDropB 3.8s linear infinite;
       }
       .node-pulse {
-        animation: pulseRing 3.6s ease-in-out infinite;
+        animation: pulseRing 3s ease-in-out infinite;
         transform-origin: 32px 32px;
       }
       @keyframes rainDropA {
-        0% { transform: translate(0px, -60px); opacity: 0; }
-        15% { opacity: 1; }
-        85% { opacity: 1; }
-        100% { transform: translate(-22px, 88px); opacity: 0; }
+        0% { transform: translate(0px, -45px); }
+        100% { transform: translate(-18px, 75px); }
       }
       @keyframes rainDropB {
-        0% { transform: translate(0px, -70px); opacity: 0; }
-        20% { opacity: 1; }
-        80% { opacity: 1; }
-        100% { transform: translate(-28px, 105px); opacity: 0; }
+        0% { transform: translate(0px, -55px); }
+        100% { transform: translate(-24px, 95px); }
       }
       @keyframes pulseRing {
-        0%, 100% { transform: scale(1); opacity: 0.45; }
-        50% { transform: scale(1.45); opacity: 0.1; }
+        0%, 100% { transform: scale(1); opacity: 0.55; }
+        50% { transform: scale(1.5); opacity: 0.12; }
       }
       @media (prefers-reduced-motion: reduce) {
         .rain-fast, .rain-slow, .node-pulse { animation: none; }
@@ -85,26 +81,31 @@
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-cool)"/>
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-crimson)"/>
 
-    <!-- Subtle Rain Streaks -->
+    <!-- Slanted Rain Streaks -->
     <g transform="rotate(14 450 90)">
-      <g class="rain-fast" stroke="url(#rain-stroke)" stroke-width="1" stroke-linecap="round">
-        <line x1="95" y1="10" x2="95" y2="54"/>
-        <line x1="185" y1="-20" x2="185" y2="32"/>
-        <line x1="310" y1="25" x2="310" y2="75"/>
-        <line x1="445" y1="-10" x2="445" y2="40"/>
-        <line x1="575" y1="18" x2="575" y2="68"/>
-        <line x1="695" y1="-15" x2="695" y2="38"/>
-        <line x1="815" y1="12" x2="815" y2="62"/>
+      <g class="rain-fast" stroke="url(#rain-stroke)" stroke-width="1.15" stroke-linecap="round">
+        <line x1="70" y1="5" x2="70" y2="55"/>
+        <line x1="150" y1="-25" x2="150" y2="30"/>
+        <line x1="235" y1="20" x2="235" y2="75"/>
+        <line x1="320" y1="-15" x2="320" y2="40"/>
+        <line x1="415" y1="25" x2="415" y2="80"/>
+        <line x1="505" y1="-10" x2="505" y2="45"/>
+        <line x1="595" y1="15" x2="595" y2="70"/>
+        <line x1="690" y1="-20" x2="690" y2="38"/>
+        <line x1="780" y1="10" x2="780" y2="65"/>
+        <line x1="860" y1="-5" x2="860" y2="50"/>
       </g>
-      <g class="rain-slow" stroke="url(#rain-stroke-soft)" stroke-width="0.9" stroke-linecap="round">
-        <line x1="50" y1="30" x2="50" y2="82"/>
-        <line x1="140" y1="0" x2="140" y2="48"/>
-        <line x1="250" y1="-25" x2="250" y2="30"/>
-        <line x1="380" y1="15" x2="380" y2="70"/>
-        <line x1="510" y1="-18" x2="510" y2="34"/>
-        <line x1="635" y1="22" x2="635" y2="78"/>
-        <line x1="755" y1="-8" x2="755" y2="45"/>
-        <line x1="860" y1="28" x2="860" y2="80"/>
+      <g class="rain-slow" stroke="url(#rain-stroke-soft)" stroke-width="0.95" stroke-linecap="round">
+        <line x1="35" y1="30" x2="35" y2="88"/>
+        <line x1="110" y1="-5" x2="110" y2="52"/>
+        <line x1="195" y1="35" x2="195" y2="95"/>
+        <line x1="280" y1="-20" x2="280" y2="38"/>
+        <line x1="365" y1="18" x2="365" y2="78"/>
+        <line x1="460" y1="-25" x2="460" y2="35"/>
+        <line x1="550" y1="28" x2="550" y2="88"/>
+        <line x1="640" y1="-12" x2="640" y2="48"/>
+        <line x1="735" y1="22" x2="735" y2="82"/>
+        <line x1="825" y1="-18" x2="825" y2="42"/>
       </g>
     </g>
   </g>
@@ -115,7 +116,7 @@
   <line x1="684" y1="48" x2="684" y2="144" stroke="#eaeef2" stroke-width="1"/>
 
   <!-- Grid Intersection Registration Ticks -->
-  <g stroke="#afb8c1" stroke-width="1">
+  <g stroke="#0969da" stroke-opacity="0.35" stroke-width="1">
     <line x1="45" y1="48" x2="51" y2="48"/>
     <line x1="48" y1="45" x2="48" y2="51"/>
     <line x1="681" y1="48" x2="687" y2="48"/>
@@ -129,7 +130,7 @@
   <!-- Top Bar: Handle & Minimal Crosshair -->
   <text x="48" y="31" fill="#656d76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" letter-spacing="2.2">@ALNOVVOLDIGOD</text>
 
-  <g stroke="#0969da" stroke-opacity="0.45" stroke-width="1" fill="none">
+  <g stroke="#0969da" stroke-opacity="0.55" stroke-width="1" fill="none">
     <circle cx="844" cy="27" r="5"/>
     <line x1="836" y1="27" x2="852" y2="27"/>
     <line x1="844" y1="19" x2="844" y2="35"/>
@@ -140,13 +141,13 @@
 
   <!-- Right Column: Monochrome Geometric Module -->
   <g transform="translate(736, 64)">
-    <rect x="0" y="0" width="64" height="64" fill="#ffffff" fill-opacity="0.55" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="64" height="64" fill="#ffffff" fill-opacity="0.65" stroke="#d0d7de" stroke-width="1"/>
     <line x1="0" y1="64" x2="64" y2="0" stroke="#d0d7de" stroke-width="1"/>
     <line x1="32" y1="0" x2="32" y2="64" stroke="#eaeef2" stroke-width="1"/>
     <line x1="0" y1="32" x2="64" y2="32" stroke="#eaeef2" stroke-width="1"/>
-    <rect x="0" y="0" width="8" height="8" fill="#0969da" fill-opacity="0.85"/>
-    <circle class="node-pulse" cx="32" cy="32" r="9" fill="none" stroke="#0969da" stroke-width="1"/>
-    <circle cx="32" cy="32" r="2.5" fill="#1f2328"/>
+    <rect x="0" y="0" width="8" height="8" fill="#0969da" fill-opacity="0.9"/>
+    <circle class="node-pulse" cx="32" cy="32" r="10" fill="none" stroke="#0969da" stroke-width="1"/>
+    <circle cx="32" cy="32" r="2.8" fill="#1f2328"/>
   </g>
 
   <!-- Outer Hairline Border -->
