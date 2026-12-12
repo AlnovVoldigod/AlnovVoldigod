@@ -5,9 +5,9 @@
     </clipPath>
 
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="0%" stop-color="#f9fafb"/>
       <stop offset="55%" stop-color="#f6f8fa"/>
-      <stop offset="100%" stop-color="#eaf1fb"/>
+      <stop offset="100%" stop-color="#e5edf8"/>
     </linearGradient>
 
     <radialGradient id="glow-cool" cx="82%" cy="52%" r="52%">
@@ -17,8 +17,8 @@
     </radialGradient>
 
     <radialGradient id="glow-crimson" cx="15%" cy="85%" r="46%">
-      <stop offset="0%" stop-color="#cf222e" stop-opacity="0.07"/>
-      <stop offset="55%" stop-color="#ff8182" stop-opacity="0.02"/>
+      <stop offset="0%" stop-color="#cf222e" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#ff8182" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
@@ -80,6 +80,11 @@
     <rect x="0" y="0" width="900" height="180" fill="url(#dot-grid)"/>
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-cool)"/>
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-crimson)"/>
+
+    <!-- Soft eclipse and crimson rim -->
+    <circle cx="768" cy="96" r="49" fill="#0d1117" fill-opacity="0.055"/>
+    <circle cx="768" cy="96" r="48" fill="none" stroke="#0969da" stroke-opacity="0.2" stroke-width="0.8"/>
+    <path d="M 797 57 A 49 49 0 0 0 797 135" fill="none" stroke="#cf222e" stroke-opacity="0.42" stroke-width="1.1"/>
 
     <!-- Slanted Rain Streaks -->
     <g transform="rotate(14 450 90)">
