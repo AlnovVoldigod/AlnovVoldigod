@@ -12,30 +12,32 @@
 
 ---
 
-### ◈ PROJECT INDEX
+### ◈ PROJECTS　/　03
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <sub>01　/　PINNED</sub><br>
+      <sub>01　·　PINNED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/mirrorboard-ai">mirrorboard-ai</a></h3>
-      <sub>TYPESCRIPT</sub>
+      <sub>⌘　TYPESCRIPT</sub>
     </td>
     <td width="33%" valign="top">
-      <sub>02　/　DAILY GAME</sub><br>
+      <sub>02　·　DAILY PUZZLE</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/sonde-daily">sonde-daily</a></h3>
-      <sub>5×5 optical probe deduction · Reddit Devvit Web</sub>
+      <sub>5×5 optical probe deduction<br>Reddit · Devvit Web</sub>
     </td>
     <td width="33%" valign="top">
-      <sub>03　/　PINNED</sub><br>
+      <sub>03　·　PINNED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/spancycle">spancycle</a></h3>
-      <sub>TYPESCRIPT</sub>
+      <sub><a href="https://spancycle.vercel.app">↗ OPEN LIVE DEMO</a><br>⌘　TYPESCRIPT</sub>
     </td>
   </tr>
 </table>
 
+---
+
 <div align="center">
 
-<sub>───　SIGNAL · STRUCTURE · BUILD　───</sub>
+<sub>01 — EXPLORE　　02 — BUILD　　03 — REPEAT</sub>
 
 </div>
