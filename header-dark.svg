@@ -88,9 +88,9 @@
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-center)"/>
 
     <!-- Quiet eclipse and crimson rim -->
-    <circle cx="768" cy="96" r="49" fill="#03060b" fill-opacity="0.42"/>
-    <circle cx="768" cy="96" r="48" fill="none" stroke="#58a6ff" stroke-opacity="0.2" stroke-width="0.8"/>
-    <path d="M 797 57 A 49 49 0 0 0 797 135" fill="none" stroke="#f43f5e" stroke-opacity="0.52" stroke-width="1.1"/>
+    <circle cx="810" cy="96" r="36" fill="#03060b" fill-opacity="0.62"/>
+    <circle cx="810" cy="96" r="36" fill="none" stroke="#58a6ff" stroke-opacity="0.3" stroke-width="0.9"/>
+    <path d="M 832 67 A 38 38 0 0 0 832 125" fill="none" stroke="#f43f5e" stroke-opacity="0.82" stroke-width="1.4"/>
 
     <!-- Slanted Rain Streaks (matching profile avatar) -->
     <g transform="rotate(14 450 90)">
