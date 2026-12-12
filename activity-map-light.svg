@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" role="img" aria-label="Activity map: code review, 93 percent commits, 1 percent issues, 6 percent pull requests">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfe"/><stop offset="1" stop-color="#eef3f8"/></linearGradient>
+    <radialGradient id="haze" cx="50%" cy="50%" r="52%"><stop offset="0" stop-color="#0969da" stop-opacity=".08"/><stop offset=".7" stop-color="#cf222e" stop-opacity=".035"/><stop offset="1" stop-color="#eef3f8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#cf222e"/></linearGradient>
+    <linearGradient id="axis" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0969da" stop-opacity=".76"/><stop offset=".58" stop-color="#0969da" stop-opacity=".52"/><stop offset="1" stop-color="#cf222e" stop-opacity=".68"/></linearGradient>
+    <clipPath id="frame"><rect x=".5" y=".5" width="599" height="379" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="600" height="380" fill="url(#panel)"/><rect width="600" height="380" fill="url(#haze)"/>
+    <g fill="#8592a0" opacity=".22" aria-hidden="true"><circle cx="42" cy="72" r=".8"/><circle cx="83" cy="320" r=".7"/><circle cx="119" cy="56" r=".65"/><circle cx="183" cy="343" r=".8"/><circle cx="218" cy="59" r=".7"/><circle cx="390" cy="48" r=".75"/><circle cx="449" cy="331" r=".7"/><circle cx="520" cy="69" r=".8"/><circle cx="557" cy="306" r=".75"/></g>
+    <g stroke="#0969da" stroke-width=".7" stroke-opacity=".3" aria-hidden="true"><path d="M160 67h4 M162 65v4 M437 317h4 M439 315v4"/></g>
+    <text x="32" y="34" fill="#59636f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.7">PROFILE ACTIVITY</text>
+    <text x="568" y="34" text-anchor="end" fill="#59636f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4">@ALNOVVOLDIGOD</text>
+    <text x="300" y="70" text-anchor="middle" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="1.15">CODE REVIEW</text>
+    <text x="300" y="315" text-anchor="middle" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">6%</text>
+    <text x="300" y="337" text-anchor="middle" fill="#59636f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.25">PULL REQUESTS</text>
+    <text x="56" y="176" text-anchor="middle" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">93%</text>
+    <text x="56" y="196" text-anchor="middle" fill="#59636f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2">COMMITS</text>
+    <text x="544" y="176" text-anchor="middle" fill="#cf222e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">1%</text>
+    <text x="544" y="196" text-anchor="middle" fill="#59636f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.2">ISSUES</text>
+    <path d="M124 185H476 M300 185V88 M300 185V283" fill="none" stroke="#59636f" stroke-opacity=".42" stroke-width="1"/>
+    <path d="M124 185H300" fill="none" stroke="url(#signal)" stroke-opacity=".18" stroke-width="7" stroke-linecap="round"/><path d="M124 185H300" fill="none" stroke="url(#signal)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M300 185V88 M300 185V283" fill="none" stroke="url(#axis)" stroke-width="1.35" stroke-linecap="round"/>
+    <circle cx="124" cy="185" r="5" fill="#fbfcfe" stroke="#0969da" stroke-width="2"/><circle cx="124" cy="185" r="1.8" fill="#0969da"/>
+    <circle cx="300" cy="185" r="7" fill="#fbfcfe" stroke="#0969da" stroke-width="1.8"/><circle cx="300" cy="185" r="2.6" fill="#cf222e"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="379" rx="12" fill="none" stroke="#d0d7de" stroke-opacity=".9"/>
+</svg>
