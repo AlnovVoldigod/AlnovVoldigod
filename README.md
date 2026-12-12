@@ -14,7 +14,7 @@
 
 ### ◈ PROJECT INDEX　/　03
 
-<table>
+<table width="100%">
   <tr>
     <td width="24%" valign="middle"><sub>01　·　PINNED</sub></td>
     <td valign="middle"><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>mirrorboard-ai</strong></a><br><sub>TYPESCRIPT</sub></td>
