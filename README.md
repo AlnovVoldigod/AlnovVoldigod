@@ -23,17 +23,17 @@
 
 ### Projects
 
-<p><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>MirrorBoard AI ↗</strong></a>　<sub>Chess · AI</sub><br>
+<p><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>MirrorBoard AI</strong></a>　<sub>Chess · AI</sub><br>
 Chess960 sparring without an eval bar; reflect on each game and compare it with your own past play.<br>
 <sub>Next.js · TypeScript · Gemini</sub></p>
 
-<p><a href="https://github.com/AlnovVoldigod/sonde-daily"><strong>SONDE ↗</strong></a>　<sub>Daily puzzle · Reddit</sub><br>
+<p><a href="https://github.com/AlnovVoldigod/sonde-daily"><strong>SONDE</strong></a>　<sub>Daily puzzle · Reddit</sub><br>
 A daily 5×5 Reddit mystery: steer a beam through mirrors to uncover the vault.<br>
 <sub>Devvit Web · TypeScript · Redis</sub></p>
 
-<p><a href="https://github.com/AlnovVoldigod/spancycle"><strong>SpanCycle ↗</strong></a>　<sub>Steel reuse · OpenBIM</sub><br>
+<p><a href="https://github.com/AlnovVoldigod/spancycle"><strong>SpanCycle</strong></a>　<sub>Steel reuse · OpenBIM</sub><br>
 Match salvaged steel to a new design, then validate each member against AISC 360-22.<br>
-<sub>OpenBIM · TypeScript · AISC 360-22　·　<a href="https://spancycle.vercel.app">Live demo ↗</a></sub></p>
+<sub>OpenBIM · TypeScript · AISC 360-22　·　<a href="https://spancycle.vercel.app">Live demo</a></sub></p>
 
 ---
 
