@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=5">
-  <img alt="Moch Noval Eka Saputra" src="./header-light.svg?v=5" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=6">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=6">
+  <img alt="Moch Noval Eka Saputra" src="./header-light.svg?v=6" width="100%">
 </picture>
 
 <div align="center">
