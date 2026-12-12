@@ -34,7 +34,8 @@
 
     <text id="reviews-percent" x="300" y="65" text-anchor="middle" fill="#f43f5e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">0%</text>
     <text x="300" y="85" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="1.15">CODE REVIEW</text>
-    <text id="reviews-count" x="300" y="102" text-anchor="middle" fill="#9aa8ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">0 reviews</text>    <text id="pull-requests-percent" x="300" y="307" text-anchor="middle" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">5%</text>
+    <text id="reviews-count" x="300" y="102" text-anchor="middle" fill="#9aa8ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">0 reviews</text>
+    <text id="pull-requests-percent" x="300" y="307" text-anchor="middle" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600">5%</text>
     <text x="300" y="328" text-anchor="middle" fill="#9aa8ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.25">PULL REQUESTS</text>
     <text id="pull-requests-count" x="300" y="348" text-anchor="middle" fill="#9aa8ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10">3 pull requests</text>
 
