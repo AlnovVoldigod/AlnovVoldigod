@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<sub><code>TE科LKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub>
+<sub><code>TELKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub>
 
 </div>
 
@@ -17,7 +17,7 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <sub>01　/　FEATURED</sub><br>
+      <sub>01　/　PINNED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/mirrorboard-ai">mirrorboard-ai</a></h3>
       <sub>TYPESCRIPT</sub>
     </td>
@@ -27,7 +27,7 @@
       <sub>5×5 optical probe deduction · Reddit Devvit Web</sub>
     </td>
     <td width="33%" valign="top">
-      <sub>03　/　FEATURED</sub><br>
+      <sub>03　/　PINNED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/spancycle">spancycle</a></h3>
       <sub>TYPESCRIPT</sub>
     </td>
