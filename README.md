@@ -13,9 +13,9 @@
 ---
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/2ecf5a419cb70b34e2b1a41994d197aef87cebfa/activity-map-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/a99e68ae4e5aa4fa2f17cf190e41b4dd2b32626c/activity-map-light.svg">
-    <img alt="Activity map: 93% commits, 6% pull requests, 1% issues, and code review" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/2ecf5a419cb70b34e2b1a41994d197aef87cebfa/activity-map-dark.svg" width="560">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-light.svg">
+    <img alt="Live GitHub activity map for the current year: commits, issues, pull requests and code reviews" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-dark.svg" width="560">
   </picture>
 </div>
 
