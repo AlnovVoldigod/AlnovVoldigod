@@ -21,20 +21,27 @@
 
 ---
 
-### ◈ PROJECT INDEX　/　03
+### ◈ PINNED PROJECTS　/　03
+
+<div align="center">
+<sub>CHESS STUDIO　·　DAILY GAME　·　CIRCULAR STEEL</sub>
+</div>
 
 <table width="100%">
   <tr>
-    <td width="24%" valign="middle"><sub>01　·　PINNED</sub></td>
-    <td valign="middle"><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>mirrorboard-ai</strong></a><br><sub>TYPESCRIPT</sub></td>
+    <td width="12%" align="center" valign="middle"><sub>01<br>AI / CHESS</sub></td>
+    <td width="57%" valign="middle"><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>MirrorBoard AI ↗</strong></a><br><sub>Chess960 sparring and self-reflection with human-centered AI coaching.</sub></td>
+    <td width="31%" align="right" valign="middle"><sub><code>Next.js</code> <code>TypeScript</code> <code>Gemini</code></sub></td>
   </tr>
   <tr>
-    <td width="24%" valign="middle"><sub>02　·　PINNED</sub></td>
-    <td valign="middle"><a href="https://github.com/AlnovVoldigod/sonde-daily"><strong>sonde-daily</strong></a><br><sub>5×5 optical probe deduction · Reddit Devvit Web</sub></td>
+    <td width="12%" align="center" valign="middle"><sub>02<br>REDDIT / GAME</sub></td>
+    <td width="57%" valign="middle"><a href="https://github.com/AlnovVoldigod/sonde-daily"><strong>SONDE ↗</strong></a><br><sub>Daily 5×5 optical deduction game built natively for Reddit.</sub></td>
+    <td width="31%" align="right" valign="middle"><sub><code>Devvit Web</code> <code>TypeScript</code> <code>Redis</code></sub></td>
   </tr>
   <tr>
-    <td width="24%" valign="middle"><sub>03　·　PINNED</sub></td>
-    <td valign="middle"><a href="https://github.com/AlnovVoldigod/spancycle"><strong>spancycle</strong></a>　·　<a href="https://spancycle.vercel.app">↗ LIVE DEMO</a><br><sub>TYPESCRIPT</sub></td>
+    <td width="12%" align="center" valign="middle"><sub>03<br>OPENBIM / REUSE</sub></td>
+    <td width="57%" valign="middle"><a href="https://github.com/AlnovVoldigod/spancycle"><strong>SpanCycle ↗</strong></a><br><sub>OpenBIM workflow for matching salvaged steel to new structural designs.</sub></td>
+    <td width="31%" align="right" valign="middle"><sub><code>OpenBIM</code> <code>TypeScript</code> <code>AISC 360-22</code><br><a href="https://spancycle.vercel.app">LIVE DEMO ↗</a></sub></td>
   </tr>
 </table>
 
