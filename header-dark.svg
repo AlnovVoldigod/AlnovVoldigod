@@ -1,166 +1,83 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="Moch Noval Eka Saputra (@ALNOVVOLDIGOD)">
   <defs>
-    <clipPath id="card-clip">
-      <rect x="0.5" y="0.5" width="899" height="179" rx="6"/>
-    </clipPath>
-
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#03050a"/>
-      <stop offset="50%" stop-color="#080b12"/>
-      <stop offset="100%" stop-color="#0d1a2d"/>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="178" rx="7"/></clipPath>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03050a"/>
+      <stop offset=".52" stop-color="#080c14"/>
+      <stop offset="1" stop-color="#0b1729"/>
     </linearGradient>
-
-    <radialGradient id="glow-cool" cx="82%" cy="52%" r="52%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-      <stop offset="45%" stop-color="#1f6feb" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="blue-haze" cx="83%" cy="53%" r="48%">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.25"/>
+      <stop offset=".48" stop-color="#58a6ff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#080c14" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="glow-crimson" cx="15%" cy="85%" r="46%">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.2"/>
-      <stop offset="55%" stop-color="#be123c" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="red-haze" cx="12%" cy="91%" r="43%">
+      <stop offset="0" stop-color="#f43f5e" stop-opacity="0.17"/>
+      <stop offset=".55" stop-color="#f43f5e" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#080c14" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="glow-center" cx="46%" cy="22%" r="40%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="eclipse-halo" cx="50%" cy="50%" r="50%">
+      <stop offset=".48" stop-color="#58a6ff" stop-opacity=".11"/>
+      <stop offset=".8" stop-color="#f43f5e" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#080c14" stop-opacity="0"/>
     </radialGradient>
-
-    <linearGradient id="rain-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#79c0ff" stop-opacity="0.52"/>
-      <stop offset="100%" stop-color="#79c0ff" stop-opacity="0"/>
+    <linearGradient id="eclipse-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#58a6ff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#f43f5e" stop-opacity=".9"/>
     </linearGradient>
-
-    <linearGradient id="rain-stroke-soft" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#a5d6ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#a5d6ff" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#a5d6ff" stop-opacity="0"/>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#303944" stop-opacity=".18"/>
+      <stop offset=".76" stop-color="#303944" stop-opacity=".68"/>
+      <stop offset=".88" stop-color="#58a6ff" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#303944" stop-opacity=".18"/>
     </linearGradient>
-
-    <linearGradient id="rule-glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#21262d"/>
-      <stop offset="45%" stop-color="#30363d"/>
-      <stop offset="82%" stop-color="#58a6ff" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#21262d"/>
+    <linearGradient id="rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8acbff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#8acbff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#8acbff" stop-opacity="0"/>
     </linearGradient>
-
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.95" fill="#3b434d" opacity="0.65"/>
+    <pattern id="stars" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r=".75" fill="#526173" opacity=".42"/>
     </pattern>
-
     <style>
-      .rain-fast {
-        animation: rainDropA 2.4s linear infinite;
-      }
-      .rain-slow {
-        animation: rainDropB 3.8s linear infinite;
-      }
-      .node-pulse {
-        animation: pulseRing 3s ease-in-out infinite;
-        transform-origin: 32px 32px;
-      }
-      @keyframes rainDropA {
-        0% { transform: translate(0px, -45px); }
-        100% { transform: translate(-18px, 75px); }
-      }
-      @keyframes rainDropB {
-        0% { transform: translate(0px, -55px); }
-        100% { transform: translate(-24px, 95px); }
-      }
-      @keyframes pulseRing {
-        0%, 100% { transform: scale(1); opacity: 0.7; }
-        50% { transform: scale(1.5); opacity: 0.15; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .rain-fast, .rain-slow, .node-pulse { animation: none; }
-      }
+      .rain { animation: drift 5s linear infinite; }
+      .pulse { animation: pulse 4.5s ease-in-out infinite; transform-origin: 0 0; }
+      @keyframes drift { from { transform: translate(0,-32px); } to { transform: translate(-11px,42px); } }
+      @keyframes pulse { 0%,100% { opacity:.45; } 50% { opacity:.9; } }
+      @media (prefers-reduced-motion: reduce) { .rain,.pulse { animation:none; } }
     </style>
   </defs>
-
-  <!-- Clipped Atmospheric Background -->
-  <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="900" height="180" fill="url(#bg-grad)"/>
-    <rect x="0" y="0" width="900" height="180" fill="url(#dot-grid)"/>
-    <rect x="0" y="0" width="900" height="180" fill="url(#glow-cool)"/>
-    <rect x="0" y="0" width="900" height="180" fill="url(#glow-crimson)"/>
-    <rect x="0" y="0" width="900" height="180" fill="url(#glow-center)"/>
-
-    <!-- Quiet eclipse and crimson rim -->
-    <circle cx="810" cy="96" r="36" fill="#03060b" fill-opacity="0.62"/>
-    <circle cx="810" cy="96" r="36" fill="none" stroke="#58a6ff" stroke-opacity="0.3" stroke-width="0.9"/>
-    <path d="M 832 67 A 38 38 0 0 0 832 125" fill="none" stroke="#f43f5e" stroke-opacity="0.82" stroke-width="1.4"/>
-
-    <!-- Slanted Rain Streaks (matching profile avatar) -->
-    <g transform="rotate(14 450 90)">
-      <g class="rain-fast" stroke="url(#rain-stroke)" stroke-width="1.15" stroke-linecap="round">
-        <line x1="70" y1="5" x2="70" y2="55"/>
-        <line x1="150" y1="-25" x2="150" y2="30"/>
-        <line x1="235" y1="20" x2="235" y2="75"/>
-        <line x1="320" y1="-15" x2="320" y2="40"/>
-        <line x1="415" y1="25" x2="415" y2="80"/>
-        <line x1="505" y1="-10" x2="505" y2="45"/>
-        <line x1="595" y1="15" x2="595" y2="70"/>
-        <line x1="690" y1="-20" x2="690" y2="38"/>
-        <line x1="780" y1="10" x2="780" y2="65"/>
-        <line x1="860" y1="-5" x2="860" y2="50"/>
-      </g>
-      <g class="rain-slow" stroke="url(#rain-stroke-soft)" stroke-width="0.95" stroke-linecap="round">
-        <line x1="35" y1="30" x2="35" y2="88"/>
-        <line x1="110" y1="-5" x2="110" y2="52"/>
-        <line x1="195" y1="35" x2="195" y2="95"/>
-        <line x1="280" y1="-20" x2="280" y2="38"/>
-        <line x1="365" y1="18" x2="365" y2="78"/>
-        <line x1="460" y1="-25" x2="460" y2="35"/>
-        <line x1="550" y1="28" x2="550" y2="88"/>
-        <line x1="640" y1="-12" x2="640" y2="48"/>
-        <line x1="735" y1="22" x2="735" y2="82"/>
-        <line x1="825" y1="-18" x2="825" y2="42"/>
-      </g>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="180" fill="url(#background)"/>
+    <rect width="900" height="180" fill="url(#stars)"/>
+    <rect width="900" height="180" fill="url(#blue-haze)"/>
+    <rect width="900" height="180" fill="url(#red-haze)"/>
+    <g class="rain" transform="rotate(13 450 90)" stroke="url(#rain)" stroke-width="1" stroke-linecap="round">
+      <path d="M90 0v50 M210 -10v55 M330 15v55 M450 -20v55 M570 10v55 M690 -15v55 M810 5v55"/>
     </g>
+
+    <line x1="48" y1="48" x2="852" y2="48" stroke="url(#rule)" stroke-width="1"/>
+    <line x1="48" y1="145" x2="852" y2="145" stroke="#303944" stroke-opacity=".5" stroke-width="1"/>
+    <line x1="684" y1="48" x2="684" y2="145" stroke="#303944" stroke-opacity=".55" stroke-width="1"/>
+
+    <g fill="none" stroke="#58a6ff" stroke-opacity=".6" stroke-width="1">
+      <path d="M45 48h7 M48.5 44.5v7 M680.5 48h7 M684 44.5v7 M45 145h7 M48.5 141.5v7 M680.5 145h7 M684 141.5v7"/>
+      <circle cx="844" cy="27" r="5"/>
+      <path d="M836 27h16 M844 19v16"/>
+    </g>
+
+    <text x="48" y="31" fill="#9ea7b3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2.4">@ALNOVVOLDIGOD</text>
+    <text x="48" y="108" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">Moch Noval Eka Saputra</text>
+
+    <!-- Eclipsed signal: one clean focal mark -->
+    <circle cx="778" cy="96" r="58" fill="url(#eclipse-halo)"/>
+    <circle cx="778" cy="96" r="39" fill="#02040a" fill-opacity=".92" stroke="url(#eclipse-rim)" stroke-width="1.2"/>
+    <circle cx="778" cy="96" r="32" fill="none" stroke="#303944" stroke-opacity=".62" stroke-width=".8"/>
+    <path d="M778 58 A38 38 0 0 1 778 134" fill="none" stroke="#f43f5e" stroke-opacity=".9" stroke-width="1.5"/>
+    <path d="M741 96h12 M803 96h12 M778 59v7 M778 126v7" stroke="#58a6ff" stroke-opacity=".68" stroke-width="1"/>
+    <circle class="pulse" cx="778" cy="96" r="3" fill="#f0f6fc"/>
+    <circle cx="778" cy="96" r="8" fill="none" stroke="#58a6ff" stroke-opacity=".65" stroke-width=".8"/>
   </g>
-
-  <!-- Swiss-Grid Structural Rules -->
-  <line x1="48" y1="48" x2="852" y2="48" stroke="url(#rule-glow)" stroke-width="1"/>
-  <line x1="48" y1="144" x2="852" y2="144" stroke="#21262d" stroke-width="1"/>
-  <line x1="684" y1="48" x2="684" y2="144" stroke="#21262d" stroke-width="1"/>
-
-  <!-- Grid Intersection Registration Ticks -->
-  <g stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1">
-    <line x1="45" y1="48" x2="51" y2="48"/>
-    <line x1="48" y1="45" x2="48" y2="51"/>
-    <line x1="681" y1="48" x2="687" y2="48"/>
-    <line x1="684" y1="45" x2="684" y2="51"/>
-    <line x1="45" y1="144" x2="51" y2="144"/>
-    <line x1="48" y1="141" x2="48" y2="147"/>
-    <line x1="681" y1="144" x2="687" y2="144"/>
-    <line x1="684" y1="141" x2="684" y2="147"/>
-  </g>
-
-  <!-- Top Bar: Handle & Minimal Crosshair -->
-  <text x="48" y="31" fill="#9ea7b3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" letter-spacing="2.2">@ALNOVVOLDIGOD</text>
-
-  <g stroke="#58a6ff" stroke-opacity="0.7" stroke-width="1" fill="none">
-    <circle cx="844" cy="27" r="5"/>
-    <line x1="836" y1="27" x2="852" y2="27"/>
-    <line x1="844" y1="19" x2="844" y2="35"/>
-  </g>
-
-  <!-- Primary Display Name -->
-  <text x="48" y="109" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">Moch Noval Eka Saputra</text>
-
-  <!-- Right Column: Monochrome Geometric Module -->
-  <g transform="translate(736, 64)">
-    <rect x="0" y="0" width="64" height="64" fill="#0d1117" fill-opacity="0.55" stroke="#3b434d" stroke-width="1"/>
-    <line x1="0" y1="64" x2="64" y2="0" stroke="#3b434d" stroke-width="1"/>
-    <line x1="32" y1="0" x2="32" y2="64" stroke="#21262d" stroke-width="1"/>
-    <line x1="0" y1="32" x2="64" y2="32" stroke="#21262d" stroke-width="1"/>
-    <rect x="0" y="0" width="8" height="8" fill="#58a6ff" fill-opacity="0.9"/>
-    <circle class="node-pulse" cx="32" cy="32" r="10" fill="none" stroke="#58a6ff" stroke-width="1"/>
-    <circle cx="32" cy="32" r="2.8" fill="#f0f6fc"/>
-  </g>
-
-  <!-- Outer Hairline Border -->
-  <rect x="0.5" y="0.5" width="899" height="179" rx="6" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect x=".5" y=".5" width="899" height="179" rx="7" fill="none" stroke="#303944" stroke-opacity=".75"/>
 </svg>
