@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/d603e22653af28b5934e5b2b4835b458f3e5531d/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/dafcbca58ef40c5125b8541c8d6d9ba15fc4c4a0/header-light.svg">
-  <img alt="Moch Noval Eka Saputra" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/c1ac858471e43281870e69ab835fa43a8d487fd0/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/917b1786f8cd5ff28d78bdd01c06fb740ca15dbe/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/86fceb1b542259f9c91dabef7148e005277435f9/header-light.svg">
+  <img alt="Moch Noval Eka Saputra" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/86fceb1b542259f9c91dabef7148e005277435f9/header-light.svg" width="100%">
 </picture>
 
 <div align="center">
