@@ -82,9 +82,9 @@
     <rect x="0" y="0" width="900" height="180" fill="url(#glow-crimson)"/>
 
     <!-- Soft eclipse and crimson rim -->
-    <circle cx="768" cy="96" r="49" fill="#0d1117" fill-opacity="0.055"/>
-    <circle cx="768" cy="96" r="48" fill="none" stroke="#0969da" stroke-opacity="0.2" stroke-width="0.8"/>
-    <path d="M 797 57 A 49 49 0 0 0 797 135" fill="none" stroke="#cf222e" stroke-opacity="0.42" stroke-width="1.1"/>
+    <circle cx="810" cy="96" r="36" fill="#0d1117" fill-opacity="0.055"/>
+    <circle cx="810" cy="96" r="36" fill="none" stroke="#0969da" stroke-opacity="0.2" stroke-width="0.8"/>
+    <path d="M 832 67 A 38 38 0 0 0 832 125" fill="none" stroke="#cf222e" stroke-opacity="0.7" stroke-width="1.4"/>
 
     <!-- Slanted Rain Streaks -->
     <g transform="rotate(14 450 90)">
