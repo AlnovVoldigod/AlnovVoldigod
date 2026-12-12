@@ -53,6 +53,18 @@
     <rect width="900" height="180" fill="url(#stars)"/>
     <rect width="900" height="180" fill="url(#blue-haze)"/>
     <rect width="900" height="180" fill="url(#red-haze)"/>
+    <g aria-hidden="true">
+      <circle cx="116" cy="72" r="1" fill="#c6e5ff" opacity=".68"/>
+      <circle cx="204" cy="36" r=".7" fill="#c6e5ff" opacity=".56"/>
+      <circle cx="296" cy="151" r=".8" fill="#f43f5e" opacity=".6"/>
+      <circle cx="405" cy="32" r=".65" fill="#c6e5ff" opacity=".52"/>
+      <circle cx="536" cy="132" r=".85" fill="#c6e5ff" opacity=".58"/>
+      <circle cx="621" cy="67" r=".65" fill="#f43f5e" opacity=".64"/>
+      <circle cx="722" cy="66" r=".9" fill="#c6e5ff" opacity=".72"/>
+      <circle cx="824" cy="56" r=".8" fill="#c6e5ff" opacity=".68"/>
+      <circle cx="836" cy="117" r=".75" fill="#f43f5e" opacity=".7"/>
+      <path d="M153 119h4 M155 117v4 M588 42h4 M590 40v4 M853 82h4 M855 80v4" stroke="#c6e5ff" stroke-width=".65" opacity=".7"/>
+    </g>
     <g class="rain" transform="rotate(13 450 90)" stroke="url(#rain)" stroke-width="1" stroke-linecap="round">
       <path d="M90 0v50 M210 -10v55 M330 15v55 M450 -20v55 M570 10v55 M690 -15v55 M810 5v55"/>
     </g>
@@ -72,11 +84,14 @@
 
     <!-- Eclipsed signal: one clean focal mark -->
     <circle cx="778" cy="96" r="58" fill="url(#eclipse-halo)"/>
+    <ellipse cx="778" cy="96" rx="53" ry="18" transform="rotate(-28 778 96)" fill="none" stroke="url(#eclipse-rim)" stroke-width=".8" stroke-opacity=".52"/>
+    <circle cx="778" cy="96" r="45" fill="none" stroke="url(#eclipse-rim)" stroke-width=".75" stroke-opacity=".42"/>
     <circle cx="778" cy="96" r="39" fill="#02040a" fill-opacity=".92" stroke="url(#eclipse-rim)" stroke-width="1.2"/>
     <circle cx="778" cy="96" r="32" fill="none" stroke="#303944" stroke-opacity=".62" stroke-width=".8"/>
     <path d="M778 58 A38 38 0 0 1 778 134" fill="none" stroke="#f43f5e" stroke-opacity=".9" stroke-width="1.5"/>
     <path d="M741 96h12 M803 96h12 M778 59v7 M778 126v7" stroke="#58a6ff" stroke-opacity=".68" stroke-width="1"/>
     <circle class="pulse" cx="778" cy="96" r="3" fill="#f0f6fc"/>
+    <circle cx="778" cy="96" r="13" fill="none" stroke="#58a6ff" stroke-opacity=".18" stroke-width=".7"/>
     <circle cx="778" cy="96" r="8" fill="none" stroke="#58a6ff" stroke-opacity=".65" stroke-width=".8"/>
   </g>
   <rect x=".5" y=".5" width="899" height="179" rx="7" fill="none" stroke="#303944" stroke-opacity=".75"/>
