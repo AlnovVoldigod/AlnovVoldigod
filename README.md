@@ -12,25 +12,20 @@
 
 ---
 
-### ◈ PROJECTS　/　03
+### ◈ PROJECT INDEX　/　03
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <sub>01　·　PINNED</sub><br>
-      <h3><a href="https://github.com/AlnovVoldigod/mirrorboard-ai">mirrorboard-ai</a></h3>
-      <sub>⌘　TYPESCRIPT</sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub>02　·　DAILY PUZZLE</sub><br>
-      <h3><a href="https://github.com/AlnovVoldigod/sonde-daily">sonde-daily</a></h3>
-      <sub>5×5 optical probe deduction<br>Reddit · Devvit Web</sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub>03　·　PINNED</sub><br>
-      <h3><a href="https://github.com/AlnovVoldigod/spancycle">spancycle</a></h3>
-      <sub><a href="https://spancycle.vercel.app">↗ OPEN LIVE DEMO</a><br>⌘　TYPESCRIPT</sub>
-    </td>
+    <td width="24%" valign="middle"><sub>01　·　PINNED</sub></td>
+    <td valign="middle"><a href="https://github.com/AlnovVoldigod/mirrorboard-ai"><strong>mirrorboard-ai</strong></a><br><sub>TYPESCRIPT</sub></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="middle"><sub>02　·　PINNED</sub></td>
+    <td valign="middle"><a href="https://github.com/AlnovVoldigod/sonde-daily"><strong>sonde-daily</strong></a><br><sub>5×5 optical probe deduction · Reddit Devvit Web</sub></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="middle"><sub>03　·　PINNED</sub></td>
+    <td valign="middle"><a href="https://github.com/AlnovVoldigod/spancycle"><strong>spancycle</strong></a>　·　<a href="https://spancycle.vercel.app">↗ LIVE DEMO</a><br><sub>TYPESCRIPT</sub></td>
   </tr>
 </table>
 
