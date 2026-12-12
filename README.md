@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td width="73%" valign="middle"><sub>03　·　OPENBIM / REUSE</sub><br><a href="https://github.com/AlnovVoldigod/spancycle"><strong>SpanCycle ↗</strong></a><br><sub>OpenBIM workflow for matching salvaged steel to new structural designs.</sub></td>
-    <td width="27%" align="right" valign="middle"><code>OpenBIM</code> <code>TypeScript</code> <code>AISC 360-22</code><br><a href="https://spancycle.vercel.app"><sub>LIVE DEMO ↗</sub></a></td>
+    <td width="27%" align="right" valign="middle"><code>OpenBIM</code> <code>TypeScript</code> <code>AISC&nbsp;360-22</code><br><a href="https://spancycle.vercel.app"><sub>LIVE DEMO ↗</sub></a></td>
   </tr>
 </table>
 
