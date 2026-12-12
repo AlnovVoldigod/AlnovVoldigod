@@ -6,38 +6,36 @@
 
 <div align="center">
 
-### Informatics student · Telkom University
-
-Building thoughtful digital experiences and exploring practical ideas through code.
-
-[![GitHub](https://img.shields.io/badge/GitHub-%40AlnovVoldigod-181717?style=flat&logo=github)](https://github.com/AlnovVoldigod)
-[![University](https://img.shields.io/badge/Telkom%20University-Student-red?style=flat)](https://github.com/AlnovVoldigod)
+<sub><code>TE科LKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub>
 
 </div>
 
 ---
 
-### Selected projects
+### ◈ PROJECT INDEX
 
 <table>
   <tr>
     <td width="33%" valign="top">
+      <sub>01　/　FEATURED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/mirrorboard-ai">mirrorboard-ai</a></h3>
-      <p>A featured project from my profile.</p>
+      <sub>TYPESCRIPT</sub>
     </td>
     <td width="33%" valign="top">
+      <sub>02　/　DAILY GAME</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/sonde-daily">sonde-daily</a></h3>
-      <p>A daily 5×5 optical probe deduction game built for Reddit with Devvit Web.</p>
+      <sub>5×5 optical probe deduction · Reddit Devvit Web</sub>
     </td>
     <td width="33%" valign="top">
+      <sub>03　/　FEATURED</sub><br>
       <h3><a href="https://github.com/AlnovVoldigod/spancycle">spancycle</a></h3>
-      <p>Explore another project from my profile.</p>
+      <sub>TYPESCRIPT</sub>
     </td>
   </tr>
 </table>
 
 <div align="center">
 
-<sub>Thanks for stopping by — feel free to explore my repositories.</sub>
+<sub>───　SIGNAL · STRUCTURE · BUILD　───</sub>
 
 </div>
