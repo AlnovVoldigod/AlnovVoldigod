@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 68" width="974" height="68" role="img" aria-label="Projects">
+  <rect width="974" height="68" fill="#0c0c0d"/>
+  <path d="M23 17H36L24 49H11ZM42 17H50L38 49H30Z" fill="#d41020"/>
+  <text x="59" y="46" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="33" font-style="italic">PROJECTS</text>
+  <g fill="#fff" transform="skewX(-18)">
+    <path d="M416 36L927 29V34ZM585 45L975 39V42ZM655 23L952 17V21Z"/>
+    <path d="M953 0h5v68h-5zM963 0h12v68h-12z" fill="#d41020"/>
+  </g>
+</svg>
