@@ -11,7 +11,7 @@ on:
     types: [submitted, dismissed]
   schedule:
     # Picks up contributions outside this repository and delayed GitHub indexing.
-    - cron: "7,22,37,52 * * * *"
+    - cron: "2/5 * * * *"
   workflow_dispatch:
 
 permissions:
