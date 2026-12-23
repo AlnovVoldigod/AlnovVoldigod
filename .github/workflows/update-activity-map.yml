@@ -1,17 +1,7 @@
-name: Update profile activity map
+name: Refresh offline activity snapshots
 
+# The profile displays the webhook service directly. Only refresh backups on demand.
 on:
-  push:
-    branches: [main]
-  issues:
-    types: [opened, reopened, deleted, transferred]
-  pull_request:
-    types: [opened, reopened, closed]
-  pull_request_review:
-    types: [submitted, dismissed]
-  schedule:
-    # Picks up contributions outside this repository and delayed GitHub indexing.
-    - cron: "2/5 * * * *"
   workflow_dispatch:
 
 permissions:

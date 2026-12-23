@@ -27,8 +27,8 @@
 <p align="center"><sub><code>TELKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub></p>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity-mobile.svg?v=3">
-  <img alt="Year-to-date contributions on GitHub. Counts and shares for commits, pull requests, code reviews and issues. Times in WIB." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity.svg?v=3" width="100%">
+  <source media="(max-width: 640px)" srcset="https://alnov-profile-activity.fisherlab-alnov.workers.dev/activity-mobile.svg">
+  <img alt="Year-to-date activity in 22 public repositories. Counts and shares for commits, pull requests, code reviews and issues. Times in WIB." src="https://alnov-profile-activity.fisherlab-alnov.workers.dev/activity.svg" width="100%">
 </picture>
 
 <h3 id="projects"><img src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/projects.svg" alt="Projects" width="100%"></h3>
