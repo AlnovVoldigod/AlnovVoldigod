@@ -1,24 +1,16 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/covers/never-give-up-mobile.jpg">
-  <img alt="Never give up! Moch Noval Eka Saputra. Three manga portraits move from a steady gaze to a defiant shout." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/covers/never-give-up.jpg" width="100%">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/cover-mobile.jpg">
+  <img alt="Moch Noval Eka Saputra. A young man looks up at the sky above the city." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/cover.jpg" width="100%">
 </picture>
+<br>
+<img alt="Asta from Black Clover. My magic is... NEVER GIVING UP!" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/asta.jpg" width="100%">
 
-<div align="center">
+<p align="center"><sub><code>TELKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub></p>
 
-<sub><code>TELKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub>
-
-</div>
-
----
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-light.svg">
-    <img alt="Live GitHub activity map for the current year: commits, issues, pull requests and code reviews" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/activity-map-dark.svg" width="560">
-  </picture>
-</div>
-
----
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity-mobile.svg">
+  <img alt="Year-to-date GitHub contributions by count and share for commits, pull requests, code reviews and issues." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity.svg" width="100%">
+</picture>
 
 ### Projects
 
@@ -40,6 +32,6 @@ Match salvaged steel to a new design, then validate each member against AISC 360
 
 <sub>01 — EXPLORE　　02 — BUILD　　03 — REPEAT</sub>
 
-<sub>Cover art from <a href="https://densho810.com/free/">Give My Regards to Black Jack</a> by SHUHO SATO · Volumes 13, 3 and 7</sub>
+<sub>Cover adapted from <a href="https://densho810.com/free/">Give My Regards to Black Jack</a> by SHUHO SATO<br>Asta fan art inspired by <em>Black Clover</em> by Yūki Tabata</sub>
 
 </div>
