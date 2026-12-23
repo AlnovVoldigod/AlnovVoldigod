@@ -1,7 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/917b1786f8cd5ff28d78bdd01c06fb740ca15dbe/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/86fceb1b542259f9c91dabef7148e005277435f9/header-light.svg">
-  <img alt="Moch Noval Eka Saputra" src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/86fceb1b542259f9c91dabef7148e005277435f9/header-light.svg" width="100%">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/covers/never-give-up-mobile.jpg">
+  <img alt="Never give up! Moch Noval Eka Saputra. Three manga portraits move from a steady gaze to a defiant shout." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/covers/never-give-up.jpg" width="100%">
 </picture>
 
 <div align="center">
@@ -40,5 +39,7 @@ Match salvaged steel to a new design, then validate each member against AISC 360
 <div align="center">
 
 <sub>01 — EXPLORE　　02 — BUILD　　03 — REPEAT</sub>
+
+<sub>Cover art from <a href="https://densho810.com/free/">Give My Regards to Black Jack</a> by SHUHO SATO · Volumes 13, 3 and 7</sub>
 
 </div>
