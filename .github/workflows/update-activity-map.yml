@@ -4,13 +4,14 @@ on:
   push:
     branches: [main]
   issues:
-    types: [opened]
+    types: [opened, reopened, deleted, transferred]
   pull_request:
     types: [opened, reopened, closed]
   pull_request_review:
-    types: [submitted]
+    types: [submitted, dismissed]
   schedule:
-    - cron: "17 * * * *"
+    # Picks up contributions outside this repository and delayed GitHub indexing.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,6 +25,7 @@ jobs:
   refresh:
     if: ${{ !github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository }}
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out the profile repository
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
@@ -31,11 +33,13 @@ jobs:
           ref: main
           persist-credentials: true
 
+      - name: Test the activity panels
+        run: node --test scripts/activity.test.mjs
+
       - name: Update current-year contribution totals
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          node scripts/update-activity.mjs
+        run: node scripts/update-activity.mjs
 
       - name: Commit the refreshed graph
         run: |

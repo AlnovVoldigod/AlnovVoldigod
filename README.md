@@ -4,27 +4,31 @@
 </picture>
 
 <p align="center">
-  <a href="https://assets.st-note.com/img/1749052871-SXM4f8twuBcmlOJnDCvrL2IT.png?width=1200"><img src="https://assets.st-note.com/img/1749052871-SXM4f8twuBcmlOJnDCvrL2IT.png?width=1200" alt="Slam Dunk · Anzai — Kalau kamu menyerah, saat itulah pertandingan berakhir." title="Kalau kamu menyerah, saat itulah pertandingan berakhir." width="34%"></a>&thinsp;<a href="https://cmsapi-frontend.naruto-official.com/site/api/naruto/Image/get?path=/naruto/jp/news/2023/10/31/QChjJylFMeHWyBNv/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A03.jpg"><img src="https://cmsapi-frontend.naruto-official.com/site/api/naruto/Image/get?path=/naruto/jp/news/2023/10/31/QChjJylFMeHWyBNv/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A03.jpg" alt="Naruto · Jiraiya — Tekad untuk tidak menyerah." title="Tekad untuk tidak menyerah." width="32%"></a>&thinsp;<a href="https://assets.st-note.com/production/uploads/images/197979860/picture_pc_61d86c59d8a0bc6a5eac4277989ee7e7.png?width=1200"><img src="https://assets.st-note.com/production/uploads/images/197979860/picture_pc_61d86c59d8a0bc6a5eac4277989ee7e7.png?width=1200" alt="Haikyu!! · Hinata — Besok, kamu akan jadi siapa?" title="Besok, kamu akan jadi siapa?" width="31%"></a><br>
-  <a href="https://assets.st-note.com/img/1765036725-r89XNhimYAeqbxLK3JvDwgFH.png?width=1200"><img src="https://assets.st-note.com/img/1765036725-r89XNhimYAeqbxLK3JvDwgFH.png?width=1200" alt="One Piece · Robin — Aku ingin hidup!" title="Aku ingin hidup!" width="39.7%"></a>&thinsp;<a href="https://assets.st-note.com/img/1641611021414-TFVD2pV1s1.jpg?width=1200"><img src="https://assets.st-note.com/img/1641611021414-TFVD2pV1s1.jpg?width=1200" alt="Demon Slayer · Tanjiro — Ayo, Tanjiro! Aku tak akan pernah menyerah!" title="Ayo, Tanjiro! Aku tak akan pernah menyerah!" width="33.8%"></a>&thinsp;<a href="https://assets.st-note.com/img/1727832007-hriI9FxnOEDZ7Q2HRNgSqUvt.png?width=1200"><img src="https://assets.st-note.com/img/1727832007-hriI9FxnOEDZ7Q2HRNgSqUvt.png?width=1200" alt="Hajime no Ippo · Kamogawa — Kerja keras tak selalu membuahkan hasil. Tapi semua yang berhasil sudah bekerja keras." title="Kerja keras tak selalu membuahkan hasil. Tapi semua yang berhasil sudah bekerja keras." width="22.35%"></a>
+  <a href="https://cdn-ak.f.st-hatena.com/images/fotolife/a/aminato1073/20140614/20140614165634.jpg"><img src="https://cdn-ak.f.st-hatena.com/images/fotolife/a/aminato1073/20140614/20140614165634.jpg" width="419" alt="Slam Dunk — Coach Anzai on when the game ends."></a>
+  <a href="https://i.pinimg.com/1200x/a6/fe/be/a6febe07d49b02b61220d8cdf7fde6be.jpg"><img src="https://i.pinimg.com/1200x/a6/fe/be/a6febe07d49b02b61220d8cdf7fde6be.jpg" width="169" alt="Haikyu!! — Hinata focuses on how to win."></a>
+  <a href="https://ih1.redbubble.net/image.3597801484.0585/flat%2C750x%2C075%2Cf-pad%2C750x1000%2Cf8f8f8.jpg"><img src="https://ih1.redbubble.net/image.3597801484.0585/flat%2C750x%2C075%2Cf-pad%2C750x1000%2Cf8f8f8.jpg" width="242" alt="Hajime no Ippo — Coach Kamogawa on hard work and success."></a><br>
+  <a href="https://i.imgur.com/tZyuQr3.jpg"><img src="https://i.imgur.com/tZyuQr3.jpg" width="301" alt="Naruto — Naruto refuses to give up his dream of becoming Hokage."></a>
+  <a href="https://pbs.twimg.com/media/EPyK09nXsAAq7Mj.jpg"><img src="https://pbs.twimg.com/media/EPyK09nXsAAq7Mj.jpg" width="274" alt="Demon Slayer — Rengoku’s words stay with Tanjiro."></a>
+  <a href="https://64.media.tumblr.com/d6d89afca5c73d022906075f9837266b/tumblr_inline_pp23finIz01tgk36p_1280.jpg"><img src="https://64.media.tumblr.com/d6d89afca5c73d022906075f9837266b/tumblr_inline_pp23finIz01tgk36p_1280.jpg" width="255" alt="One Piece — Zoro vows never to lose again."></a>
 </p>
 
 <details>
-<summary>Arti singkat dialog dan sumber enam panel</summary>
+<summary>Manga credits</summary>
 
-- **[Slam Dunk](https://note.com/nakamimien/n/n5dd450ee1576)** · Takehiko Inoue<br>“Kalau kamu menyerah, saat itulah pertandingan berakhir.”
-- **[Naruto](https://naruto-official.com/en/news/01_1643)** · Masashi Kishimoto<br>“Tekad untuk tidak menyerah.”
-- **[Haikyu!!](https://note.com/motive_townew/n/n4bf8778eff59)** · Haruichi Furudate<br>“Besok, kamu akan jadi siapa?”
-- **[One Piece](https://note.com/bossizm/n/n30522012f385)** · Eiichiro Oda<br>“Aku ingin hidup!”
-- **[Demon Slayer](https://note.com/mirokukatsu/n/nd9e41f4c2a58)** · Koyoharu Gotouge<br>“Ayo, Tanjiro! Aku tak akan pernah menyerah!”
-- **[Hajime no Ippo](https://note.com/yoh0919/n/nbe8830e1a792)** · George Morikawa<br>“Kerja keras tak selalu membuahkan hasil. Tapi semua yang berhasil sudah bekerja keras.”
+- [Slam Dunk](https://english-cimic.hatenablog.com/entry/2014/06/14/170855) · Takehiko Inoue
+- [Haikyu!!](https://www.pinterest.com/pin/haikyu--18366310973486971/) · Haruichi Furudate
+- [Hajime no Ippo](https://www.redbubble.com/i/art-board-print/Hajime-no-Ippo-Motivation-by-isaaclns/110910585.JUXJO) · George Morikawa
+- [Naruto](https://tvtropes.org/pmwiki/pmwiki.php/YMMV/Naruto) · Masashi Kishimoto
+- [Demon Slayer](https://x.com/dumbyuu/status/1224005847103234048) · Koyoharu Gotouge
+- [One Piece](https://www.tumblr.com/opbackgrounds/184057271522/okay-so-this-seems-to-be-a-pretty-direct-parallel) · Eiichiro Oda
 
 </details>
 
 <p align="center"><sub><code>TELKOM UNIVERSITY</code>　·　<code>@ALNOVVOLDIGOD</code></sub></p>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity-mobile.svg">
-  <img alt="Year-to-date GitHub contributions by count and share for commits, pull requests, code reviews and issues." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity.svg" width="100%">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity-mobile.svg?v=2">
+  <img alt="Year-to-date contributions on GitHub. Counts and shares for commits, pull requests, code reviews and issues. Times in WIB." src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/activity.svg?v=2" width="100%">
 </picture>
 
 <h3 id="projects"><img src="https://raw.githubusercontent.com/AlnovVoldigod/AlnovVoldigod/main/panels/projects.svg" alt="Projects" width="100%"></h3>
@@ -47,6 +51,6 @@ Find which beams from an old building fit a new design, then check each match ag
 
 <sub>01 — EXPLORE　　02 — BUILD　　03 — REPEAT</sub>
 
-<sub>Cover adapted from <a href="https://densho810.com/free/">Give My Regards to Black Jack</a> by SHUHO SATO</sub>
+<sub>Cover and activity artwork adapted from <a href="https://densho810.com/free/">Give My Regards to Black Jack</a> by SHUHO SATO</sub>
 
 </div>
